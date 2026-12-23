@@ -18,7 +18,7 @@ ChatGPT es el entorno actual de gobernanza. La autoridad final permanece en el F
 
 ## Proyectos y fundamentos
 - [MSI](MSI/README.md): activo y maduro en su operación; desarrollo tecnológico en curso.
-- [Imperio Agéntico](IMPERIO_AGENTICO/README.md): activo en germinación durante siete días.
+- [Imperio Agéntico](IMPERIO_AGENTICO/README.md): evaluación de siete días concluida; continuidad aprobada por el Fundador.
 - [SANTA_MEMORY](SANTA_MEMORY/README.md): fundamentos de memoria y pensamiento.
 - [Sarovi](SAROVI/README.md): visión del primer agente.
 
@@ -30,4 +30,4 @@ ChatGPT es el entorno actual de gobernanza. La autoridad final permanece en el F
 ## Colaboración
 Se agradecen observaciones sobre trazabilidad, límites de autoridad, continuidad, seguridad y pruebas de aceptación. Este portafolio contiene documentación seleccionada, no el código completo ni datos operativos privados.
 
-Fecha de corte: 28/11/2026. La visión de tres capas fue ratificada por el Fundador. El nombre técnico de la tercera capa y la función concreta de Grok quedan pendientes de diseño y validación.
+Fecha de corte: 23/12/2026. La visión de tres capas fue ratificada por el Fundador. El nombre técnico de la tercera capa y la función concreta de Grok quedan pendientes de diseño y validación.

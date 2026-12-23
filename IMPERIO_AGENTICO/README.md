@@ -1,6 +1,6 @@
 # Imperio Agéntico — IA-001
 
-Estado: activo en germinación. Ventana prevista: 28 de noviembre al 4 de diciembre de 2026. Fecha efectiva y precio de renovación pendientes.
+Estado: evaluación concluida; continuidad aprobada por el Fundador. Ventana de evaluación: 28 de noviembre al 4 de diciembre de 2026. Renovación prevista para enero de 2027.
 
 Mediante ChatGPT y Desktop Commander Remote se creó un repositorio documental local con ocho carpetas y tres documentos mínimos. [E-003 — Infraestructura y RELEVO](evidencias/01-repositorio-y-relevo.md).
 
@@ -15,4 +15,4 @@ Mediante ChatGPT y Desktop Commander Remote se creó un repositorio documental l
 | 6 | Valor y costo; dictamen preventivo |
 | 7 | Decisión de continuidad |
 
-Resultados académicos pendientes de evidencia. No se reproducen materiales privados de la comunidad. La continuidad requiere evidencia de valor y decisión del Fundador.
+Resultados satisfactorios según la valoración del Fundador; evidencia académica pendiente de documentar. No se reproducen materiales privados de la comunidad. La continuidad requiere evidencia de valor y decisión del Fundador.
